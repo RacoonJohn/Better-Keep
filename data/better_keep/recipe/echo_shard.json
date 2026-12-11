@@ -1,0 +1,14 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "glow_ink_sac",
+        "amethyst_shard",
+        "amethyst_shard",
+        "amethyst_shard",
+        "amethyst_shard"
+    ],
+    "result": {
+        "id": "echo_shard",
+        "count": 4
+    }
+}

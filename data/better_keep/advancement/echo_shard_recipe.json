@@ -1,0 +1,33 @@
+{
+    "criteria": {
+        "amethyst":{
+            "trigger": "tick",
+            "conditions": {
+                "player": {
+                    "slots": {
+                        "container.*": {
+                            "items": "amethyst_shard"
+                        }
+                    }
+                }
+            }
+        },
+        "glow_ink_sac":{
+            "trigger": "tick",
+            "conditions": {
+                "player": {
+                    "slots": {
+                        "container.*": {
+                            "items": "glow_ink_sac"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "better_keep:echo_shard"
+        ]
+    }
+}

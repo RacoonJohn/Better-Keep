@@ -1,0 +1,12 @@
+{
+    "condition": "random_chance",
+    "chance": {
+        "type": "score",
+        "score":"bk.tmp",
+        "target": {
+            "type": "fixed",
+            "name": "#chance"
+        },
+        "scale": 0.01
+    }
+}
