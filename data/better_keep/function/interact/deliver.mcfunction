@@ -21,6 +21,11 @@ data remove storage better_keep:tmp drop
 data modify storage better_keep:tmp drop set from entity @s data.armor
 execute if data storage better_keep:tmp drop[0] run function better_keep:drop/items
 
+data remove storage better_keep:tmp drop
 
-scoreboard players operation #rem bk.tmp < max_xp_back bk.settings
-execute if score #rem bk.tmp matches 1.. run function better_keep:drop/xp_loop
+
+scoreboard players operation #rem bk.tmp = @s bk.xp
+execute store result storage better_keep:tmp args.x int 1 run scoreboard players operation #rem bk.tmp < max_xp_back bk.settings
+function better_keep:drop/xp with storage better_keep:tmp
+scoreboard players reset #rem bk.tmp
+

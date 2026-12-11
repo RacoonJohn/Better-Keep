@@ -1,8 +1,5 @@
-say on_death
 
-# runs as the dead player, at their death position
 scoreboard players set @s bk.deaths 0
-scoreboard players add #counter bk.id 1
 execute store result score #y bk.tmp run data get entity @s Pos[1]
 
 
