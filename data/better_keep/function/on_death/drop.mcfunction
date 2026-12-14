@@ -31,7 +31,7 @@ data modify storage better_keep:tmp drop append from entity @s equipment.feet
 execute if score offhand_hotbar_or_armor bk.settings matches 1 run data modify storage better_keep:tmp drop append from entity @s equipment.offhand
 execute if data storage better_keep:tmp drop[0] run function better_keep:drop/items
 
-loot spawn ~ ~ ~ loot better_keep:player_head
+execute if score drop_head bk.settings matches 1 run loot spawn ~ ~ ~ loot better_keep:player_head
 
 clear @s
 

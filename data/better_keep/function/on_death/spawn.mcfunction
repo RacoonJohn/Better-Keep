@@ -1,3 +1,6 @@
+execute unless score @s bk.id matches 1.. run function better_keep:on_death/get_id
+
+
 # runs as the dead player, at the (clamped) spawn position
 $summon interaction ~ $(y) ~ {width:0.8,height:0.8,Tags:["bk.new","bk.interact"],Passengers:[{id:"item_display",transformation:{translation:[0,-0.2,0],scale:[0.8,0.8,0.8],left_rotation:[0,0,0,1],right_rotation:[0,0,0,1]},interpolation_duration:20,Tags:["bk.new","bk.display"]}]}
 
@@ -7,6 +10,9 @@ loot replace entity @e[type=item_display,tag=bk.new,limit=1] container.0 loot be
 # store 7 x death level xp point
 execute store result score @e[type=interaction,tag=bk.new,limit=1] bk.xp run experience query @s levels
 scoreboard players operation @e[type=interaction,tag=bk.new,limit=1] bk.xp *= #7 bk.tmp
+
+scoreboard players operation @e[type=interaction,tag=bk.new,limit=1] bk.owner = @s bk.id
+
 
 # reset the player's experience (keep_inventory would otherwise keep it)
 xp set @s 0 levels

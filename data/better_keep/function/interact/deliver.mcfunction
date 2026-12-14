@@ -2,7 +2,7 @@
 
 scoreboard players set #chance bk.tmp 100
 data modify storage better_keep:tmp drop set value []
-execute on passengers run data modify storage better_keep:tmp drop append from entity @s item
+execute if score drop_head bk.settings matches 1 on passengers run data modify storage better_keep:tmp drop append from entity @s item
 execute if data storage better_keep:tmp drop[0] run function better_keep:drop/items
 
 scoreboard players operation #chance bk.tmp = item_back_chance_percent bk.settings

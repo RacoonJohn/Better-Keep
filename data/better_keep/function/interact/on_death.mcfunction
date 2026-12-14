@@ -1,5 +1,5 @@
 
-scoreboard players set @s bk.deaths 0
+scoreboard players reset @s bk.deaths
 execute store result score #y bk.tmp run data get entity @s Pos[1]
 
 

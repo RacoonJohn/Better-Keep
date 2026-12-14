@@ -1,6 +1,8 @@
 
-execute on attacker run tag @s add bk.player
-execute unless entity @a[tag=bk.player] on target run tag @s add bk.player
+scoreboard players operation #search bk.id = @s bk.owner
+
+execute on attacker run tag @s[predicate=better_keep:id] add bk.player
+execute unless entity @a[tag=bk.player] on target run tag @s[predicate=better_keep:id] add bk.player
 
 execute unless entity @a[tag=bk.player] run return fail
 
