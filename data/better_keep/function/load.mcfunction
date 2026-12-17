@@ -1,4 +1,5 @@
 gamerule keep_inventory true
+forceload add 3000000 0
 
 scoreboard objectives add bk.deaths deathCount
 scoreboard objectives add bk.id dummy
