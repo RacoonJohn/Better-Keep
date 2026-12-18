@@ -24,10 +24,14 @@ execute if score offhand_hotbar_or_armor bk.settings matches 0 run data modify s
 execute if data storage better_keep:tmp drop[0] run function better_keep:drop/items
 
 data modify storage better_keep:tmp drop set value []
-data modify storage better_keep:tmp drop append from entity @s equipment.head
-data modify storage better_keep:tmp drop append from entity @s equipment.chest
-data modify storage better_keep:tmp drop append from entity @s equipment.legs
-data modify storage better_keep:tmp drop append from entity @s equipment.feet
+data modify storage better_keep:tmp drop prepend from entity @s equipment.head
+data modify storage better_keep:tmp drop[0].Slot set value 0b
+data modify storage better_keep:tmp drop prepend from entity @s equipment.chest
+data modify storage better_keep:tmp drop[0].Slot set value 1b
+data modify storage better_keep:tmp drop prepend from entity @s equipment.legs
+data modify storage better_keep:tmp drop[0].Slot set value 2b
+data modify storage better_keep:tmp drop prepend from entity @s equipment.feet
+data modify storage better_keep:tmp drop[0].Slot set value 3b
 execute if score offhand_hotbar_or_armor bk.settings matches 1 run data modify storage better_keep:tmp drop append from entity @s equipment.offhand
 execute if data storage better_keep:tmp drop[0] run function better_keep:drop/items
 
