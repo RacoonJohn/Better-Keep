@@ -8,6 +8,15 @@ data remove storage better_keep:tmp drop[{Slot:5b}]
 data remove storage better_keep:tmp drop[{Slot:6b}]
 data remove storage better_keep:tmp drop[{Slot:7b}]
 data remove storage better_keep:tmp drop[{Slot:8b}]
+data modify storage better_keep:tmp drop[{Slot:27b}].Slot set value 0b
+data modify storage better_keep:tmp drop[{Slot:28b}].Slot set value 1b
+data modify storage better_keep:tmp drop[{Slot:29b}].Slot set value 2b
+data modify storage better_keep:tmp drop[{Slot:30b}].Slot set value 3b
+data modify storage better_keep:tmp drop[{Slot:31b}].Slot set value 4b
+data modify storage better_keep:tmp drop[{Slot:32b}].Slot set value 5b
+data modify storage better_keep:tmp drop[{Slot:33b}].Slot set value 6b
+data modify storage better_keep:tmp drop[{Slot:34b}].Slot set value 7b
+data modify storage better_keep:tmp drop[{Slot:35b}].Slot set value 8b
 execute if data storage better_keep:tmp drop[0] run function better_keep:drop/items
 
 data modify storage better_keep:tmp drop set value []
