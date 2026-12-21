@@ -56,7 +56,7 @@ clear @s
 execute store result score #xp bk.tmp run xp query @s levels
 scoreboard players operation #xp bk.tmp *= #7 bk.tmp
 scoreboard players operation #xp bk.tmp < max_xp_back bk.settings
-execute summon experience_orb run function better_keep:on_death/drop_xp
+execute summon experience_orb run function better_keep:player/on_death/drop_xp
 
 xp set @s 0 levels
 xp set @s 0 points

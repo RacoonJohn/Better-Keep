@@ -7,6 +7,6 @@ execute if score #y bk.tmp matches 2048.. run return fail
 
 scoreboard players add #y bk.tmp 32
 
-execute positioned ~ ~32 ~ run function better_keep:on_death/get_min_max_height_loop
+execute positioned ~ ~32 ~ run function better_keep:player/on_death/get_min_max_height_loop
 
 

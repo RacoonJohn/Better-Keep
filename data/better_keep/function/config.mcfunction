@@ -19,17 +19,6 @@ data modify storage better_keep:tmp dialog set value {\
     },\
     {\
       "type": "minecraft:number_range",\
-      "key": "item_back_chance_percent",\
-      "label": {\
-        "text": "Item back chance (in percent)"\
-      },\
-      "start": 0,\
-      "end": 100,\
-      "step": 1,\
-      "initial": 0\
-    },\
-    {\
-      "type": "minecraft:number_range",\
       "key": "item_keep_chance_percent",\
       "label": {\
         "text": "Item keep chance (in percent)"\
@@ -41,31 +30,9 @@ data modify storage better_keep:tmp dialog set value {\
     },\
     {\
       "type": "minecraft:number_range",\
-      "key": "hotbar_back_chance_percent",\
-      "label": {\
-        "text": "Hotbar back chance (in percent)"\
-      },\
-      "start": 0,\
-      "end": 100,\
-      "step": 1,\
-      "initial": 0\
-    },\
-    {\
-      "type": "minecraft:number_range",\
       "key": "hotbar_keep_chance_percent",\
       "label": {\
         "text": "Hotbar keep chance (in percent)"\
-      },\
-      "start": 0,\
-      "end": 100,\
-      "step": 1,\
-      "initial": 0\
-    },\
-    {\
-      "type": "minecraft:number_range",\
-      "key": "armor_back_chance_percent",\
-      "label": {\
-        "text": "Armor back chance (in percent)"\
       },\
       "start": 0,\
       "end": 100,\
@@ -123,11 +90,8 @@ data modify storage better_keep:tmp dialog set value {\
 
 
 execute store result storage better_keep:tmp dialog.inputs[{"key":"max_xp_back"}].initial int 1 run scoreboard players get max_xp_back bk.settings
-execute store result storage better_keep:tmp dialog.inputs[{"key":"item_back_chance_percent"}].initial int 1 run scoreboard players get item_back_chance_percent bk.settings
 execute store result storage better_keep:tmp dialog.inputs[{"key":"item_keep_chance_percent"}].initial int 1 run scoreboard players get item_keep_chance_percent bk.settings
-execute store result storage better_keep:tmp dialog.inputs[{"key":"hotbar_back_chance_percent"}].initial int 1 run scoreboard players get hotbar_back_chance_percent bk.settings
 execute store result storage better_keep:tmp dialog.inputs[{"key":"hotbar_keep_chance_percent"}].initial int 1 run scoreboard players get hotbar_keep_chance_percent bk.settings
-execute store result storage better_keep:tmp dialog.inputs[{"key":"armor_back_chance_percent"}].initial int 1 run scoreboard players get armor_back_chance_percent bk.settings
 execute store result storage better_keep:tmp dialog.inputs[{"key":"armor_keep_chance_percent"}].initial int 1 run scoreboard players get armor_keep_chance_percent bk.settings
 execute store result storage better_keep:tmp dialog.inputs[{"key":"offhand_hotbar_or_armor"}].initial int 1 run scoreboard players get offhand_hotbar_or_armor bk.settings
 execute if score drop_head bk.settings matches 0 run data modify storage better_keep:tmp dialog.inputs[{"key":"drop_head"}].initial set value false

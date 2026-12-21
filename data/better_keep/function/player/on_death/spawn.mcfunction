@@ -1,5 +1,3 @@
-execute unless score @s bk.id matches 1.. run function better_keep:on_death/get_id
-
 
 # runs as the dead player, at the (clamped) spawn position
 summon interaction ~ ~ ~ {width:0.8,height:0.8,Tags:["bk.new","bk.interact"],Passengers:[{id:"item_display",transformation:{translation:[0,-0.2,0],scale:[0.8,0.8,0.8],left_rotation:[0,0,0,1],right_rotation:[0,0,0,1]},interpolation_duration:20,Tags:["bk.new","bk.display"]}]}

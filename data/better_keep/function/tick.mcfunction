@@ -1,10 +1,4 @@
-execute as @a at @s run function better_keep:charge
-
-execute as @a[scores={bk.deaths=1..}] at @s run function better_keep:interact/on_death
-
-execute at @a run tag @e[type=interaction,tag=bk.interact,distance=..16] add bk.to_run
-execute as @e[type=interaction,tag=bk.interact,tag=bk.to_run] at @s run function better_keep:interact/collect
-tag @e[type=interaction,tag=bk.interact,tag=bk.to_run] remove bk.to_run
+execute as @a at @s run function better_keep:player/tick
 
 execute store result score #time bk.tmp run time query gametime
 scoreboard players operation #time bk.tmp %= #80 bk.tmp

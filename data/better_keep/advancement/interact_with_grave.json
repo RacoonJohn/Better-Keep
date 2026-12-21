@@ -1,0 +1,31 @@
+{
+    "criteria": {
+        "interact":{
+            "trigger": "player_interacted_with_entity",
+            "conditions": {
+                "entity": {
+                    "type":"interaction",
+                    "nbt": {"Tags":["bk.interact"]}
+                }
+            }
+        },
+        "attack":{
+            "trigger": "player_hurt_entity",
+            "conditions": {
+                "entity": {
+                    "type":"interaction",
+                    "nbt": {"Tags":["bk.interact"]}
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "attack",
+            "interact"
+        ]
+    ],
+    "rewards": {
+        "function": "better_keep:player/collect"
+    }
+}
