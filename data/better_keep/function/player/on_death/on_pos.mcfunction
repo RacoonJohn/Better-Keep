@@ -5,6 +5,6 @@ execute unless items entity @s container.* recovery_compass unless items entity 
 
 scoreboard players operation #count bk.tmp = #max_y bk.tmp
 scoreboard players operation #count bk.tmp -= #min_y bk.tmp
-execute if block ~ ~ ~ lava run return run function better_keep:player/on_death/raycast
+execute if block ~ ~ ~ lava align y run return run function better_keep:player/on_death/raycast
 
 function better_keep:player/on_death/spawn
