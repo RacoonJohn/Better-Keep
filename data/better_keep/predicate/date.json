@@ -1,0 +1,16 @@
+{
+    "condition": "entity_scores",
+    "entity": "this",
+    "scores": {
+        "bk.date": {
+            "max": {
+                "type": "score",
+                "target": {
+                    "type": "fixed",
+                    "name": "#gametime"
+                },
+                "score": "bk.tmp"
+            }   
+        }
+    }
+}

@@ -1,3 +1,5 @@
+execute store result score #gametime bk.tmp run time query gametime
+
 execute as @a at @s run function better_keep:player/tick
 
 execute store result score #time bk.tmp run time query gametime
@@ -10,3 +12,4 @@ execute if score #time bk.tmp matches 60 as @e[type=item_display,tag=bk.display]
 kill @e[type=interaction,tag=bk.interact,predicate=!better_keep:have_passenger]
 kill @e[type=item_display,tag=bk.display,predicate=!better_keep:have_vehicle]
 
+kill @e[type=item,tag=bk.custom,predicate=better_keep:date]
