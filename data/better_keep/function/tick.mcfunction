@@ -12,4 +12,6 @@ execute if score #time bk.tmp matches 60 as @e[type=item_display,tag=bk.display]
 kill @e[type=interaction,tag=bk.interact,predicate=!better_keep:have_passenger]
 kill @e[type=item_display,tag=bk.display,predicate=!better_keep:have_vehicle]
 
-kill @e[type=item,tag=bk.custom,predicate=better_keep:date]
+
+scoreboard players remove @e[type=item,tag=bk.custom] bk.date 1
+kill @e[type=item,tag=bk.custom,scores={bk.date=..0}]
