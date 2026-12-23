@@ -1,3 +1,5 @@
+tag @a remove bk.player
+
 scoreboard players set #chance bk.tmp 100
 
 data modify storage better_keep:tmp drop set from entity @s Inventory
