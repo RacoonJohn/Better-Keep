@@ -1,7 +1,10 @@
-# runs as the interaction, at its position, when interacted
+# runs as the interaction, when interacted
 
-# deliver to the player who took the head (nearest player)
-execute at @p[tag=bk.player] run function better_keep:interact/deliver
+
+
+# deliver to the owner
+execute unless score restitute_items bk.settings matches 1 at @p[tag=bk.player] run function better_keep:interact/deliver
+execute if score restitute_items bk.settings matches 1 at @p[tag=bk.player] run function better_keep:interact/restitute
 
 execute on passengers run kill @s
 kill @s

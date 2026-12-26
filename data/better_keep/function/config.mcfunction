@@ -70,6 +70,16 @@ data modify storage better_keep:tmp dialog set value {\
       "initial": false,\
       "on_true": "1",\
       "on_false": "0"\
+    },\
+    {\
+      "type": "minecraft:boolean",\
+      "key": "restitute_items",\
+      "label": {\
+        "text": "Resititute Items"\
+      },\
+      "initial": false,\
+      "on_true": "1",\
+      "on_false": "0"\
     }\
   ],\
   "after_action": "close",\
@@ -82,7 +92,7 @@ data modify storage better_keep:tmp dialog set value {\
       },\
       "action": {\
         "type": "minecraft:dynamic/run_command",\
-        "template": "/function better_keep:config/save {drop_head:$(drop_head),max_xp_back:$(max_xp_back),item_back_chance_percent:$(item_back_chance_percent),item_keep_chance_percent:$(item_keep_chance_percent),hotbar_back_chance_percent:$(hotbar_back_chance_percent),hotbar_keep_chance_percent:$(hotbar_keep_chance_percent),armor_back_chance_percent:$(armor_back_chance_percent),armor_keep_chance_percent:$(armor_keep_chance_percent),offhand_hotbar_or_armor:$(offhand_hotbar_or_armor)}"\
+        "template": "/function better_keep:config/save {restitute_items:$(restitute_items),drop_head:$(drop_head),max_xp_back:$(max_xp_back),item_back_chance_percent:$(item_back_chance_percent),item_keep_chance_percent:$(item_keep_chance_percent),hotbar_back_chance_percent:$(hotbar_back_chance_percent),hotbar_keep_chance_percent:$(hotbar_keep_chance_percent),armor_back_chance_percent:$(armor_back_chance_percent),armor_keep_chance_percent:$(armor_keep_chance_percent),offhand_hotbar_or_armor:$(offhand_hotbar_or_armor)}"\
       }\
     }\
   ]\
@@ -96,6 +106,9 @@ execute store result storage better_keep:tmp dialog.inputs[{"key":"armor_keep_ch
 execute store result storage better_keep:tmp dialog.inputs[{"key":"offhand_hotbar_or_armor"}].initial int 1 run scoreboard players get offhand_hotbar_or_armor bk.settings
 execute if score drop_head bk.settings matches 0 run data modify storage better_keep:tmp dialog.inputs[{"key":"drop_head"}].initial set value false
 execute if score drop_head bk.settings matches 1 run data modify storage better_keep:tmp dialog.inputs[{"key":"drop_head"}].initial set value true
+
+execute if score restitute_items bk.settings matches 0 run data modify storage better_keep:tmp dialog.inputs[{"key":"restitute_items"}].initial set value false
+execute if score restitute_items bk.settings matches 1 run data modify storage better_keep:tmp dialog.inputs[{"key":"restitute_items"}].initial set value true
 
 
 function better_keep:config/show_dialog with storage better_keep:tmp

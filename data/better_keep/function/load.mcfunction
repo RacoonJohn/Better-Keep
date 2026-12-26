@@ -24,4 +24,5 @@ execute unless score hotbar_keep_chance_percent bk.settings matches 0.. run scor
 execute unless score armor_keep_chance_percent bk.settings matches 0.. run scoreboard players set armor_keep_chance_percent bk.settings 100
 
 execute unless score offhand_hotbar_or_armor bk.settings matches 0.. run scoreboard players set offhand_hotbar_or_armor bk.settings 0
-execute unless score drop_head bk.settings matches 0.. run scoreboard players set drop_head bk.settings 0
+execute unless score drop_head bk.settings matches 0..1 run scoreboard players set drop_head bk.settings 0
+execute unless score restitute_items bk.settings matches 0..1 run scoreboard players set restitute_items bk.settings 1
